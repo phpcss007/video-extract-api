@@ -1,0 +1,13 @@
+{
+  "name": "video-extract-api",
+  "version": "1.0.0",
+  "description": "视频提取API - Vercel部署",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
+
